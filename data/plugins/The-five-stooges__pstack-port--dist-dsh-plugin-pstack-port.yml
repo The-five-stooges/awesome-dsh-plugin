@@ -1,0 +1,7 @@
+url: https://github.com/The-five-stooges/pstack-port/tree/main/dist/dsh-plugin/pstack-port
+name: The-five-stooges/pstack-port#pstack-port
+category: workflow
+description:
+  en: 'Native DeepSeek Harness Cordis bundle porting pstack from cursor/plugins: 65 skills including poteto-mode, 24 principles, 22 playbooks, Agent Teams role prompts, and automatic parallel fan-out.'
+  zh: '面向 DeepSeek Harness 的原生 Cordis 插件，移植 cursor/plugins 的 pstack：65 个技能，含 poteto-mode、24 条原则、22 个 playbook、Agent Teams 角色提示与自动并行 fan-out。'
+icon: https://raw.githubusercontent.com/The-five-stooges/pstack-port/main/dist/minimax-plugin/pstack-port/icon.png
